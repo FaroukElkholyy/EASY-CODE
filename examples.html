@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EasyCode – Worked Examples</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <img src="logo.png" alt="EasyCode Logo" class="brand-logo">
+      <div class="brand-text">
+        <div class="brand-title">EASYCODE</div>
+        <div class="brand-subtitle">Java Training Website</div>
+      </div>
+    </a>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="lessons.html">Lessons</a>
+      <a href="examples.html">Examples</a>
+      <a href="quiz.html">Quiz</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page">
+    <h1 class="page-title">Worked Examples</h1>
+    <p class="page-intro">Simple solved Java programs for each concept.</p>
+
+    <section class="example-card">
+        <h2>Example 1 – Input and Output</h2>
+        <p>Read a name and age from the user and display a welcome message.</p>
+<pre><code>import java.util.Scanner;
+
+public class WelcomeMessage {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter your name: ");
+        String name = input.nextLine();
+
+        System.out.print("Enter your age: ");
+        int age = input.nextInt();
+
+        System.out.println("Welcome, " + name + "!");
+        System.out.println("Next year you will be " + (age + 1));
+    }
+}</code></pre>
+    </section>
+
+    <section class="example-card">
+        <h2>Example 2 – Average of Three Numbers</h2>
+        <p>Use numeric operators to calculate the average of three grades.</p>
+<pre><code>import java.util.Scanner;
+
+public class AverageGrades {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter first grade: ");
+        double g1 = input.nextDouble();
+
+        System.out.print("Enter second grade: ");
+        double g2 = input.nextDouble();
+
+        System.out.print("Enter third grade: ");
+        double g3 = input.nextDouble();
+
+        double average = (g1 + g2 + g3) / 3;
+        System.out.println("Average grade = " + average);
+    }
+}</code></pre>
+    </section>
+
+    <section class="example-card">
+        <h2>Example 3 – Check Even or Odd</h2>
+        <p>Use a condition and the remainder operator to check if a number is even.</p>
+<pre><code>import java.util.Scanner;
+
+public class EvenOrOdd {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int number = input.nextInt();
+
+        if (number % 2 == 0) {
+            System.out.println("Even number");
+        } else {
+            System.out.println("Odd number");
+        }
+    }
+}</code></pre>
+    </section>
+</main>
+
+<footer class="site-footer">
+    © 2025 EasyCode – Java Training Website
+</footer>
+</body>
+</html>
